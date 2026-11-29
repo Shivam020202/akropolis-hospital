@@ -465,6 +465,14 @@ function schemaPhysician(array $doctor): string {
         $schema['address'] = $doctor['address'];
     }
 
+    if (!empty($doctor['hasMap'])) {
+        $schema['hasMap'] = $doctor['hasMap'];
+    }
+
+    if (!empty($doctor['sameAs'])) {
+        $schema['sameAs'] = $doctor['sameAs'];
+    }
+
     if (!empty($doctor['image'])) {
         $schema['image'] = $doctor['image'];
     }
