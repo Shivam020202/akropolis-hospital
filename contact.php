@@ -305,7 +305,7 @@ include 'includes/head.php';
             <!-- Directions -->
 
             <a
-                href="https://maps.app.goo.gl/K9MHnMvWnVQS6eXs8"
+                href="https://www.google.com/maps/place/Akropolis+Super+Speciality+Hospital/@28.3975446,77.0456037,17z/data=!3m1!4b1!4m6!3m5!1s0x390d23971c50e10b:0xf294f48f7588a6bd!8m2!3d28.3975446!4d77.0456037!16s%2Fg%2F11kq1g6x8l"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="group bg-white border border-gray-100 rounded-2xl p-6 shadow-sm hover:shadow-lg transition-all duration-300"
@@ -864,7 +864,7 @@ include 'includes/head.php';
                     <!-- Directions CTA -->
 
                     <a
-                        href="https://maps.app.goo.gl/K9MHnMvWnVQS6eXs8"
+                        href="https://www.google.com/maps/place/Akropolis+Super+Speciality+Hospital/@28.3975446,77.0456037,17z/data=!3m1!4b1!4m6!3m5!1s0x390d23971c50e10b:0xf294f48f7588a6bd!8m2!3d28.3975446!4d77.0456037!16s%2Fg%2F11kq1g6x8l"
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label="Get directions to Akropolis Super Speciality Hospital in Gurugram"
