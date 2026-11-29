@@ -437,11 +437,11 @@ include __DIR__ . '/../includes/head.php';
 
 
                     <a
-                        href="tel:7303777692"
+                        href="tel:07303777692"
                         class="inline-flex items-center justify-center gap-2 bg-white text-[#0F1A33] hover:bg-gray-100 px-7 py-3.5 rounded-xl font-semibold transition"
                     >
                         <?php echo getIcon('Phone', 'w-5 h-5'); ?>
-                        Call 7303777692
+                        Call 073037 77692
                     </a>
 
                 </div>
@@ -1451,9 +1451,12 @@ include __DIR__ . '/../includes/head.php';
                     Consultation Location
                 </p>
 
-                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
-                    Akropolis Super Speciality Hospital
-                </h2>
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2">
+    Dr. Prateek Girotra </h2>
+
+<p class="text-base md:text-lg font-medium text-gray-600 mb-4">
+    Practising at Akropolis Super Speciality Hospital
+</p>
 
                 <p class="text-gray-600 leading-7 mb-6">
                     OPD No.1, Akropolis Hospital, Sector 69, Gurugram, Haryana 122101.
@@ -1463,7 +1466,7 @@ include __DIR__ . '/../includes/head.php';
                 <div class="space-y-4 mb-7">
 
                     <a
-                        href="tel:7303777692"
+                        href="tel:07303777692"
                         class="flex items-center gap-3 text-gray-700 hover:text-[#328CCB] transition"
                     >
 
@@ -1477,7 +1480,7 @@ include __DIR__ . '/../includes/head.php';
                             </span>
 
                             <span class="font-semibold">
-                                7303777692
+                                073037 77692
                             </span>
                         </span>
 
@@ -1615,11 +1618,11 @@ include __DIR__ . '/../includes/head.php';
 
 
                     <a
-                        href="tel:7303777692"
+                        href="tel:07303777692"
                         class="inline-flex items-center justify-center gap-2 bg-white text-[#0F1A33] hover:bg-gray-100 px-7 py-3.5 rounded-xl font-semibold transition"
                     >
                         <?php echo getIcon('Phone', 'w-5 h-5'); ?>
-                        Call 7303777692
+                        Call 073037 77692
                     </a>
 
                 </div>
@@ -1642,7 +1645,7 @@ include __DIR__ . '/../includes/head.php';
     <div class="grid grid-cols-2 gap-2 p-2">
 
         <a
-            href="tel:7303777692"
+            href="tel:07303777692"
             class="inline-flex items-center justify-center gap-2 bg-[#0F1A33] text-white rounded-lg py-3 font-semibold text-sm"
         >
             <?php echo getIcon('Phone', 'w-4 h-4'); ?>
