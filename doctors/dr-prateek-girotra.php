@@ -202,15 +202,24 @@ $faq_schema = json_encode(
 $schema_blocks = [
 
     schemaPhysician([
-        'name' => $doctor_name,
-        'id' => $doctorId,
-        'specialty' => 'Orthopaedic Surgery',
-        'image' => $doctor_image,
-        'bio' => $doctor_description,
-        'qualifications' => [
-            $doctor_qualification
-        ],
-    ]),
+    'name' => $doctor_name,
+    'id' => $doctorId,
+    'specialty' => 'Orthopaedic Surgery',
+    'image' => $doctor_image,
+    'bio' => $doctor_description,
+    'qualifications' => [
+        $doctor_qualification
+    ],
+    'telephone' => '+91-7303777692',
+    'address' => [
+        '@type' => 'PostalAddress',
+        'streetAddress' => 'OPD No.1, Akropolis Hospital, Sector 69',
+        'addressLocality' => 'Gurugram',
+        'addressRegion' => 'Haryana',
+        'postalCode' => '122101',
+        'addressCountry' => 'IN',
+    ],
+]),
 
     schemaBreadcrumb([
         [
