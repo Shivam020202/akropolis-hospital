@@ -1485,7 +1485,7 @@ include __DIR__ . '/../includes/head.php';
 
 
                     <a
-                        href="https://maps.google.com/?q=Akropolis+Super+Speciality+Hospital+Sector+69+Gurugram"
+                        href="https://www.google.com/maps/place/Dr.+Prateek+Girotra/@28.3976172,77.0430143,17z/data=!3m1!4b1!4m6!3m5!1s0x390d23c6867ce941:0x4dafe8e61ea930ac!8m2!3d28.3976125!4d77.0455946!16s%2Fg%2F11xvm4s_nh"
                         target="_blank"
                         rel="noopener noreferrer"
                         class="inline-flex items-center gap-2 text-[#328CCB] font-semibold"
