@@ -457,6 +457,14 @@ function schemaPhysician(array $doctor): string {
         ],
     ];
 
+    if (!empty($doctor['telephone'])) {
+        $schema['telephone'] = $doctor['telephone'];
+    }
+
+    if (!empty($doctor['address']) && is_array($doctor['address'])) {
+        $schema['address'] = $doctor['address'];
+    }
+
     if (!empty($doctor['image'])) {
         $schema['image'] = $doctor['image'];
     }
