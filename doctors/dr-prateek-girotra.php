@@ -437,11 +437,11 @@ include __DIR__ . '/../includes/head.php';
 
 
                     <a
-                        href="tel:9100009744"
+                        href="tel:7303777692"
                         class="inline-flex items-center justify-center gap-2 bg-white text-[#0F1A33] hover:bg-gray-100 px-7 py-3.5 rounded-xl font-semibold transition"
                     >
                         <?php echo getIcon('Phone', 'w-5 h-5'); ?>
-                        Call 9100009744
+                        Call 7303777692
                     </a>
 
                 </div>
@@ -1615,11 +1615,11 @@ include __DIR__ . '/../includes/head.php';
 
 
                     <a
-                        href="tel:9100009744"
+                        href="tel:7303777692"
                         class="inline-flex items-center justify-center gap-2 bg-white text-[#0F1A33] hover:bg-gray-100 px-7 py-3.5 rounded-xl font-semibold transition"
                     >
                         <?php echo getIcon('Phone', 'w-5 h-5'); ?>
-                        Call 9100009744
+                        Call 7303777692
                     </a>
 
                 </div>
@@ -1642,7 +1642,7 @@ include __DIR__ . '/../includes/head.php';
     <div class="grid grid-cols-2 gap-2 p-2">
 
         <a
-            href="tel:9100009744"
+            href="tel:7303777692"
             class="inline-flex items-center justify-center gap-2 bg-[#0F1A33] text-white rounded-lg py-3 font-semibold text-sm"
         >
             <?php echo getIcon('Phone', 'w-4 h-4'); ?>
