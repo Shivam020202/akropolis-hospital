@@ -205,12 +205,17 @@ $schema_blocks = [
     'name' => $doctor_name,
     'id' => $doctorId,
     'specialty' => 'Orthopaedic Surgery',
-    'image' => $doctor_image,
+
+    'image' => 'https://akropolishospital.com/assets/images/homepage/Dr%20Prateek%20Girotra.webp',
+
     'bio' => $doctor_description,
+
     'qualifications' => [
         $doctor_qualification
     ],
+
     'telephone' => '+91-7303777692',
+
     'address' => [
         '@type' => 'PostalAddress',
         'streetAddress' => 'OPD No.1, Akropolis Hospital, Sector 69',
@@ -219,7 +224,14 @@ $schema_blocks = [
         'postalCode' => '122101',
         'addressCountry' => 'IN',
     ],
+
+    'hasMap' => 'https://www.google.com/maps/place/Dr.+Prateek+Girotra/@28.3976172,77.0430143,17z/data=!3m1!4b1!4m6!3m5!1s0x390d23c6867ce941:0x4dafe8e61ea930ac!8m2!3d28.3976125!4d77.0455946!16s%2Fg%2F11xvm4s_nh',
+
+    'sameAs' => 'https://www.google.com/maps/place/Dr.+Prateek+Girotra/@28.3976172,77.0430143,17z/data=!3m1!4b1!4m6!3m5!1s0x390d23c6867ce941:0x4dafe8e61ea930ac!8m2!3d28.3976125!4d77.0455946!16s%2Fg%2F11xvm4s_nh',
 ]),
+
+                        
+
 
     schemaBreadcrumb([
         [
