@@ -13,7 +13,7 @@ $blogs = [
     'excerpt' => 'An ankle sprain can cause pain, swelling, bruising and difficulty walking after the ankle twists or rolls. Learn about Ankle Sprain Symptoms, treatment options, recovery time and when an injury needs medical assessment.',
     'image' => '/assets/images/blog/English/ankle-sprain.webp',
     'image_alt' => 'Medical illustration showing an ankle sprain involving the outer ankle ligaments',
-    'author' => 'Dr Prateek Girotra',
+    'author' => 'Dr. Prateek Girotra',
     'category' => 'Orthopedics',
     'tags' => [
         'Ankle Sprain',
@@ -410,7 +410,7 @@ $blogs = [
 
 <p>If ankle pain, swelling, instability or difficulty walking is not improving as expected, an orthopaedic assessment can help determine whether you have a straightforward ligament sprain or another injury that requires a different treatment approach.</p>
 
-<p>You can learn more about the <a href="/orthopedics">Orthopedics department at Akropolis Super Speciality Hospital</a> or read about <a href="/doctors/dr-prateek-girotra">Dr Prateek Girotra</a>.</p>
+<p>You can learn more about the <a href="/orthopedics">Orthopedics department at Akropolis Super Speciality Hospital</a> or read about <a href="/doctors/dr-prateek-girotra">Dr. Prateek Girotra</a>.</p>
 
 <div class="my-10 rounded-2xl bg-gradient-to-r from-[#328CCB] to-[#2a7bb5] p-8 text-center text-white shadow-xl">
     <h3 class="!mt-0 !mb-3 !border-0 !pl-0 !text-white">Persistent Ankle Pain or Instability?</h3>
@@ -456,7 +456,7 @@ $blogs = [
     'excerpt' => 'A rotator cuff tear can cause shoulder pain, weakness and difficulty lifting the arm. Learn about rotator cuff tear symptoms, diagnosis and treatment options, including physiotherapy, injections and surgery.',
     'image' => '/assets/images/blog/English/rotator-cuff-tear.webp',
     'image_alt' => 'Medical illustration showing a rotator cuff tear in the shoulder',
-    'author' => 'Dr Prateek Girotra',
+    'author' => 'Dr. Prateek Girotra',
     'category' => 'Orthopedics',
     'tags' => [
         'Rotator Cuff Tear',
@@ -1932,7 +1932,7 @@ $blogs = [
     'excerpt' => 'Hip pain can affect walking, sitting, sleeping and everyday movement. Understand common hip pain causes, symptoms by location, diagnosis methods and treatment options, including physiotherapy and surgery.',
     'image' => '\assets\images\blog\English\hip-pain-causes-diagnosis-treatment-options.webp',
     'image_alt' => 'Medical illustration showing the hip joint and common areas of hip pain',
-    'author' => 'Dr Prateek Girotra',
+    'author' => 'Dr. Prateek Girotra',
     'category' => 'Orthopedics',
     'tags' => [
         'Hip Pain',
@@ -2430,7 +2430,7 @@ $blogs = [
     'excerpt' => 'A meniscus tear can cause knee pain, swelling, stiffness and difficulty moving the joint. Learn about common meniscus tear symptoms, diagnosis, non-surgical treatment, surgery options and recovery considerations.',
     'image' => '\assets\images\blog\English\meniscus-tear-symptoms-diagnosis-treatment-options.webp',
     'image_alt' => 'Medical illustration showing a torn meniscus in the knee joint',
-    'author' => 'Dr Prateek Girotra',
+    'author' => 'Dr. Prateek Girotra',
     'category' => 'Orthopedics',
     'tags' => ['Meniscus Tear', 'Meniscus Tear Symptoms', 'Meniscus Tear Diagnosis', 'Meniscus Tear Treatment', 'Knee Cartilage Injury', 'Knee Pain', 'Orthopedics'],
     'read_time' => '10 min read',
@@ -2905,7 +2905,7 @@ $blogs = [
     'excerpt' => 'Learn about ACL tear symptoms, common causes, diagnosis, treatment options and recovery time. Understand when physiotherapy may help, when surgery is considered and how rehabilitation supports a safe return to activity.',
     'image' => '/assets/images/blog/English/acl-tear-symptoms-diagnosis-treatment-recovery-time.webp',
     'image_alt' => 'Medical illustration of an anterior cruciate ligament tear in the knee, showing the injured ligament and surrounding knee structures',
-    'author' => 'Dr Prateek Girotra',
+    'author' => 'Dr. Prateek Girotra',
     'category' => 'Orthopedics',
     'tags' => ['ACL Tear', 'ACL Tear Symptoms', 'ACL Tear Diagnosis', 'ACL Tear Treatment', 'ACL Tear Recovery Time', 'Knee Ligament Injury', 'Orthopedics'],
     'read_time' => '10 min read',
@@ -3271,7 +3271,7 @@ $blogs = [
     'excerpt' => 'Learn about frozen shoulder symptoms, causes, treatment options and recovery time. Understand the stages of frozen shoulder and when to consult an orthopaedic specialist.',
     'image' => '/assets/images/blog/English/frozen-shoulder-symptoms-causes-treatment-recovery-time.webp',
     'image_alt' => 'Medical illustration showing frozen shoulder, restricted shoulder movement and inflammation around the shoulder joint capsule',
-    'author' => 'Dr Prateek Girotra',
+    'author' => 'Dr. Prateek Girotra',
     'category' => 'Orthopedics',
     'tags' => ['Frozen Shoulder', 'Frozen Shoulder Symptoms', 'Frozen Shoulder Causes', 'Frozen Shoulder Treatment', 'Frozen Shoulder Recovery Time', 'Shoulder Pain', 'Orthopedics'],
     'read_time' => '10 min read',
@@ -3612,7 +3612,7 @@ $blogs = [
     'excerpt' => 'Learn about cervical spondylosis symptoms, neck stiffness, causes, diagnosis and treatment options. Understand which exercises may help and when neck pain needs medical attention.',
     'image' => '\assets\images\blog\English\cervical-spondylosis-symptoms-neck-stiffness-treatment.webp',
     'image_alt' => 'Medical illustration of cervical spondylosis showing age-related changes in the neck vertebrae and nearby nerves',
-    'author' => 'Dr Prateek Girotra',
+    'author' => 'Dr. Prateek Girotra',
     'category' => 'Orthopedics',
     'tags' => ['Cervical Spondylosis', 'Cervical Spondylosis Symptoms', 'Cervical Spondylosis Treatment', 'Neck Stiffness', 'Neck Pain', 'Orthopedics'],
     'read_time' => '10 min read',
@@ -3931,7 +3931,7 @@ $blogs = [
     'excerpt' => 'Learn about sciatica symptoms, common causes, diagnosis, treatment options and recovery. Understand when leg pain needs medical attention and how to manage it safely.',
     'image' => '\assets\images\blog\English\sciatica-symptoms-causes-treatment-recovery.webp',
     'image_alt' => 'Sciatica symptoms and treatment showing a herniated spinal disc pressing on a nearby nerve',
-    'author' => 'Dr Prateek Girotra',
+    'author' => 'Dr. Prateek Girotra',
     'category' => 'Orthopedics',
     'tags' => ['Sciatica', 'Sciatica Symptoms', 'Sciatica Causes', 'Sciatica Treatment', 'Back Pain', 'Orthopedics'],
     'read_time' => '10 min read',
@@ -4234,7 +4234,7 @@ $blogs = [
     'excerpt' => 'Learn about slip disc symptoms, how doctors diagnose a herniated disc, treatment options without surgery, recovery, and warning signs that need urgent care.',
     'image' => '\assets\images\blog\English\slip-disc-symptoms-diagnosis-treatment.webp',
     'image_alt' => 'Slip disc symptoms, diagnosis and treatment options showing a herniated spinal disc pressing on a nearby nerve',
-    'author' => 'Dr Prateek Girotra',
+    'author' => 'Dr. Prateek Girotra',
     'category' => 'Orthopedics',
     'tags' => ['slip disc symptoms', 'slip disc diagnosis', 'slip disc treatment', 'herniated disc', 'slipped disc', 'sciatica', 'spinal disc'],
     'read_time' => '11 min read',
@@ -4569,7 +4569,7 @@ $blogs = [
     'excerpt' => 'Learn about common causes of lower back pain, symptoms, home care, medical treatments, and warning signs that need urgent medical attention.',
     'image' => '\assets\images\blog\English\lower-back-pain.webp',
     'image_alt' => 'Lower back pain causes and treatment, showing the lumbar spine and the area commonly affected by pain',
-    'author' => 'Dr Prateek Girotra',
+    'author' => 'Dr. Prateek Girotra',
     'category' => 'Orthopedics',
     'tags' => ['lower back pain', 'lower back pain causes', 'back pain treatment', 'lumbar pain', 'sciatica', 'back pain relief', 'orthopedics'],
     'read_time' => '10 min read',
@@ -4872,7 +4872,7 @@ This article is for general educational purposes only and does not replace profe
     'excerpt' => 'Understand the knee replacement cost in India, including implant prices, surgeon fees, hospital packages, robotic surgery, insurance coverage, and recovery expenses.',
     'image' => '/assets/images/blog/English/knee-replacement-cost-india.webp',
     'image_alt' => 'Knee replacement surgery cost in India, showing an artificial knee implant and key treatment cost factors',
-    'author' => 'Dr Prateek Girotra',
+    'author' => 'Dr. Prateek Girotra',
     'category' => 'Orthopedics',
     'tags' => ['knee replacement cost in India', 'knee replacement surgery', 'total knee replacement', 'knee implant cost', 'orthopedic surgery cost', 'knee replacement insurance'],
     'read_time' => '10 min read',
@@ -5248,7 +5248,7 @@ This article is intended for general educational purposes and does not replace a
     'excerpt' => 'Understand knee osteoarthritis symptoms, the four commonly described stages, diagnosis, and treatment options, including exercise, medication, injections, and knee replacement surgery.',
     'image' => '/assets/images/blog/English/knee-osteoarthritis.webp',
     'image_alt' => 'Knee osteoarthritis symptoms, stages, cartilage damage and treatment options',
-    'author' => 'Dr Prateek Girotra',
+    'author' => 'Dr. Prateek Girotra',
     'category' => 'Orthopedics',
     'tags' => [
         'knee osteoarthritis',
@@ -5613,7 +5613,7 @@ This article is intended for general educational purposes and does not replace a
     'excerpt'      => 'Experiencing knee pain while walking or climbing stairs? Learn about common causes, warning signs, treatment options, exercises, and ways to protect your knee health.',
     'image'        => '/assets/images/blog/English/knee-pain-while-walking.webp',
     'image_alt'    => 'Knee pain while walking or climbing stairs, showing common causes and treatment options', 
-    'author'       => 'Dr Prateek Girotra',
+    'author'       => 'Dr. Prateek Girotra',
     'category'     => 'Orthopedics',
     'tags'         => [
         'knee pain while walking',
