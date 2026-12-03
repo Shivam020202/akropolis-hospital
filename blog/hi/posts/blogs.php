@@ -144,7 +144,7 @@ $blogs = [
     ],
     'read_time' => '10 min read',
     'published_at' => '2026-12-03',
-    'status' => 'draft',
+    'status' => 'published',
 
     'faqs' => [
         [
