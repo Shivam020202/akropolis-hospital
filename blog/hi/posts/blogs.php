@@ -391,7 +391,7 @@ $blogs = [
     <a href="/contact" class="article-cta inline-block rounded-full bg-[#D66C43] px-8 py-3 font-bold no-underline transition-all hover:bg-[#c55a36]" style="color:#ffffff !important; text-decoration:none !important;">Consult an Orthopaedic Specialist</a>
 </div>
 
-<h2>Medical References and Further Reading</h2>
+<h2>चिकित्सकीय संदर्भ और आगे पढ़ें</h2>
 
 <p>नीचे दिए गए authoritative medical sources की मदद से इस लेख की जानकारी को तैयार और cross-check किया गया है। ये स्रोत सामान्य patient education के लिए हैं और किसी व्यक्ति की medical examination का विकल्प नहीं हैं।</p>
 
