@@ -129,9 +129,9 @@ $blogs = [
     'slug' => 'kamar-dard-kab-gambhir-mana-jata-hai',
     'title' => 'कमर दर्द क्यों होता है? 5 चेतावनी संकेत जिनमें डॉक्टर को दिखाना चाहिए',
     'excerpt' => 'कमर दर्द अक्सर मांसपेशियों, रोजमर्रा की गतिविधियों या बिना किसी गंभीर बीमारी के भी हो सकता है। जानें कमर दर्द के सामान्य कारण, 5 चेतावनी संकेत, कमर दर्द में डॉक्टर को कब दिखाएं और कमर दर्द का इलाज कैसे किया जाता है।',
-    'image' => '/assets/images/blog/Hindi/kamar-dard-kab-gambhir-mana-jata-800x600.webp',
+    'image' => '/assets/images/blog/Hindi/kamar-dard.webp',
     'image_alt' => 'कमर दर्द के सामान्य कारण और चेतावनी संकेत दिखाता चिकित्सा चित्र',
-    'author' => 'Dr Prateek Girotra',
+    'author' => 'Dr. Prateek Girotra',
     'category' => 'Orthopedics',
     'tags' => [
         'कमर दर्द',
