@@ -295,8 +295,7 @@ Acute isolated Meniscus Tear की clinical evaluation और treatment पर 
 
 <p>यह लेख सामान्य health education के लिए है। इसमें दी गई जानकारी किसी व्यक्ति की जांच, diagnosis या व्यक्तिगत treatment plan का विकल्प नहीं है। घुटने के दर्द के कारण और सही उपचार व्यक्ति की उम्र, symptoms, medical history, physical examination और जरूरत पड़ने पर investigations पर निर्भर करते हैं। गंभीर या तेजी से बिगड़ते symptoms में तुरंत medical care लें।</p>
 '
-];
-?>
+],
 
     [
     'slug' => 'kamar-dard-kab-gambhir-mana-jata-hai',
