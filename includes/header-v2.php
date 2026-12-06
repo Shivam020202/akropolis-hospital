@@ -178,7 +178,11 @@ class="dropdown-panel mega-menu-glass absolute left-1/2 transform -translate-x-1
 </p>
 
 <p class="text-sm text-gray-600">
-Meet our medical specialists
+    <?php if ($item['name'] === 'Blog'): ?>
+        Explore health articles in English and Hindi
+    <?php else: ?>
+        Meet our medical specialists
+    <?php endif; ?>
 </p>
 </div>
 
