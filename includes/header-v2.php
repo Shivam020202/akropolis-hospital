@@ -59,7 +59,23 @@ $doctors ?? []
 )
 ],
           ['name' => 'Services', 'href' => '/services', 'page' => 'services', 'hasDropdown' => true],
-          ['name' => 'Blog', 'href' => '/blog', 'page' => 'blog'],
+          [
+    'name' => 'Blog',
+    'href' => '/blog/',
+    'page' => 'blog',
+    'children' => [
+        [
+            'name' => 'English Blogs',
+            'href' => '/blog/en/',
+            'page' => 'blog/en'
+        ],
+        [
+            'name' => 'Hindi Blogs',
+            'href' => '/blog/hi/',
+            'page' => 'blog/hi'
+        ]
+    ]
+],
           ['name' => 'Contact', 'href' => '/contact', 'page' => 'contact']
       ];
 
