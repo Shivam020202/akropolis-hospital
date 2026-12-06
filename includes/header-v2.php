@@ -34,7 +34,30 @@
           ],
 
           ['name' => 'Departments', 'href' => '/departments', 'page' => 'departments', 'hasMegaMenu' => true],
-          ['name' => 'Doctors', 'href' => '/doctors', 'page' => 'doctors'],
+          [
+'name' => 'Doctors',
+'href' => '/doctors',
+'page' => 'doctors',
+'children' => array_merge(
+[
+[
+'name' => 'All Doctors',
+'href' => '/doctors',
+'page' => 'doctors'
+]
+],
+array_map(
+function ($doctor) {
+return [
+'name' => $doctor['name'],
+'href' => '/doctors/' . $doctor['id'],
+'page' => 'doctors/' . $doctor['id']
+];
+},
+$doctors ?? []
+)
+)
+],
           ['name' => 'Services', 'href' => '/services', 'page' => 'services', 'hasDropdown' => true],
           ['name' => 'Blog', 'href' => '/blog', 'page' => 'blog'],
           ['name' => 'Contact', 'href' => '/contact', 'page' => 'contact']
@@ -135,25 +158,39 @@
 
             <?php elseif (!empty($item['children'])): ?>
 
-              <!-- About Dropdown -->
-              <div
-                id="about-dropdown"
-                class="dropdown-panel mega-menu-glass absolute left-1/2 transform -translate-x-1/2 w-64 rounded-xl shadow-2xl border border-gray-100 py-3"
-              >
+<!-- Navigation Dropdown -->
+<div
+id="<?php echo htmlspecialchars(strtolower($item['name']), ENT_QUOTES, 'UTF-8'); ?>-dropdown"
+class="dropdown-panel mega-menu-glass absolute left-1/2 transform -translate-x-1/2 w-80 rounded-xl shadow-2xl border border-gray-100 py-3"
+>
 
-                <?php foreach ($item['children'] as $child): ?>
+<div class="px-4 py-2 border-b border-gray-100">
+<p class="font-bold text-gray-900">
+<?php echo htmlspecialchars($item['name'], ENT_QUOTES, 'UTF-8'); ?>
+</p>
 
-                  <a
-                    href="<?php echo htmlspecialchars($child['href'], ENT_QUOTES, 'UTF-8'); ?>"
-                    class="nav-link block px-4 py-3 text-gray-700 hover:bg-[#328CCB]/5 hover:text-[#328CCB] transition-colors duration-200 font-medium"
-                    data-page="<?php echo htmlspecialchars($child['page'] ?? '', ENT_QUOTES, 'UTF-8'); ?>"
-                  >
-                    <?php echo htmlspecialchars($child['name'], ENT_QUOTES, 'UTF-8'); ?>
-                  </a>
+<p class="text-sm text-gray-600">
+Meet our medical specialists
+</p>
+</div>
 
-                <?php endforeach; ?>
+<div class="py-2">
 
-              </div>
+<?php foreach ($item['children'] as $child): ?>
+
+<a
+href="<?php echo htmlspecialchars($child['href'], ENT_QUOTES, 'UTF-8'); ?>"
+class="nav-link block px-4 py-3 text-gray-700 hover:bg-[#328CCB]/5 hover:text-[#328CCB] transition-colors duration-200 font-medium"
+data-page="<?php echo htmlspecialchars($child['page'] ?? '', ENT_QUOTES, 'UTF-8'); ?>"
+>
+<?php echo htmlspecialchars($child['name'], ENT_QUOTES, 'UTF-8'); ?>
+</a>
+
+<?php endforeach; ?>
+
+</div>
+
+</div>
 
             <?php elseif (!empty($item['hasDropdown'])): ?>
 
