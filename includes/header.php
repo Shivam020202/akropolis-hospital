@@ -26,7 +26,23 @@
             ['name' => 'Departments', 'href' => '/departments.php', 'page' => 'departments', 'hasMegaMenu' => true],
             ['name' => 'Doctors', 'href' => '/doctors.php', 'page' => 'doctors'],
             ['name' => 'Services', 'href' => '/departments.php#services', 'hasDropdown' => true],
-            ['name' => 'Blog', 'href' => '/blog', 'page' => 'blog'],
+            [
+    'name' => 'Blog',
+    'href' => '/blog',
+    'page' => 'blog',
+    'children' => [
+        [
+            'name' => 'English Blogs',
+            'href' => '/blog/en/',
+            'page' => 'blog/en'
+        ],
+        [
+            'name' => 'Hindi Blogs',
+            'href' => '/blog/hi/',
+            'page' => 'blog/hi'
+        ]
+    ]
+],
             ['name' => 'Contact', 'href' => '/contact.php', 'page' => 'contact']
         ];
 
