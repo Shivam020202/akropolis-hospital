@@ -28,7 +28,7 @@
             ['name' => 'Services', 'href' => '/departments.php#services', 'hasDropdown' => true],
             [
     'name' => 'Blog',
-    'href' => '/blog',
+    'href' => '/blog/',
     'page' => 'blog',
     'children' => [
         [
