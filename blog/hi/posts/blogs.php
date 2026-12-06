@@ -1001,11 +1001,17 @@ Acute isolated Meniscus Tear की clinical evaluation और treatment पर 
 
 <p>सबसे सही तरीका है कि पहले दर्द का कारण समझा जाए, फिर मरीज की जरूरत और घुटने की स्थिति के अनुसार उपचार चुना जाए।</p>
 
-<h2>घुटने के दर्द के लिए Orthopedic Consultation</h2>
+<h2>घुटने के दर्द के लिए Orthopaedic Consultation कब लें?</h2>
 
-<p>अगर घुटने का दर्द लगातार बना हुआ है, चलने-फिरने या सीढ़ियां चढ़ने में परेशानी हो रही है या उपचार के बावजूद राहत नहीं मिल रही है, तो सही कारण की जांच कराना और उपलब्ध उपचार विकल्प समझना जरूरी है।</p>
+<p>अगर घुटने का दर्द लगातार बना हुआ है, चलने-फिरने या सीढ़ियां चढ़ने में परेशानी हो रही है, घुटने में सूजन या अस्थिरता महसूस होती है, या उपचार के बावजूद सुधार नहीं हो रहा है, तो Orthopaedic assessment से दर्द का कारण समझने और सही उपचार विकल्प तय करने में मदद मिल सकती है।</p>
 
-<p>आप <a href="/orthopedics">Akropolis Super Speciality Hospital के Orthopedics Department</a> के बारे में जान सकते हैं या <a href="/doctors/dr-prateek-girotra">Dr. Prateek Girotra</a> की जानकारी देख सकते हैं। जरूरत होने पर <a href="/contact">परामर्श के लिए संपर्क करें</a>।</p>
+<p>आप <a href="/orthopedics">Akropolis Super Speciality Hospital के Orthopedics Department</a> के बारे में जान सकते हैं या <a href="/doctors/dr-prateek-girotra">Dr. Prateek Girotra</a> की जानकारी देख सकते हैं।</p>
+
+<div class="my-10 rounded-2xl bg-gradient-to-r from-[#328CCB] to-[#2a7bb5] p-8 text-center text-white shadow-xl">
+    <h3 class="!mt-0 !mb-3 !border-0 !pl-0 !text-white">क्या घुटने का दर्द आपकी रोजमर्रा की गतिविधियों को प्रभावित कर रहा है?</h3>
+    <p class="!mb-6 !text-white">अगर दर्द चलने, सीढ़ियां चढ़ने या सामान्य काम करने में परेशानी पैदा कर रहा है, तो सही कारण की जांच से यह समझने में मदद मिल सकती है कि आपके लिए कौन सा उपचार उपयुक्त है।</p>
+    <a href="/contact" class="article-cta inline-block rounded-full bg-[#D66C43] px-8 py-3 font-bold no-underline transition-all hover:bg-[#c55a36]" style="color:#ffffff !important; text-decoration:none !important;">Book a Consultation</a>
+</div>
 
 <h2>चिकित्सकीय संदर्भ और आगे पढ़ें</h2>
 
