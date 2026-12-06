@@ -264,7 +264,11 @@ $blogs = [
 
 <p><a href="/doctors/dr-prateek-girotra">Dr Prateek Girotra</a>, Director &amp; Head, Department of Orthopedics, Trauma, Joint Replacement और Arthroscopy में विशेषज्ञता रखते हैं।</p>
 
-<p>अगर आपको घुटने के दर्द के बारे में व्यक्तिगत medical evaluation की जरूरत है, तो <a href="/contact">Akropolis Hospital से consultation के लिए संपर्क करें</a>।</p>
+<div class="my-10 rounded-2xl bg-gradient-to-r from-[#328CCB] to-[#2a7bb5] p-8 text-center text-white shadow-xl">
+    <h3 class="!mt-0 !mb-3 !border-0 !pl-0 !text-white">क्या घुटने का दर्द आपकी रोजमर्रा की गतिविधियों को प्रभावित कर रहा है?</h3>
+    <p class="!mb-6 !text-white">अगर घुटने का दर्द लगातार बना हुआ है या चलने-फिरने में परेशानी पैदा कर रहा है, तो Orthopedic evaluation से इसके कारण और उपयुक्त treatment options समझने में मदद मिल सकती है।</p>
+    <a href="/contact" class="article-cta inline-block rounded-full bg-[#D66C43] px-8 py-3 font-bold no-underline transition-all hover:bg-[#c55a36]" style="color:#ffffff !important; text-decoration:none !important;">Book a Consultation</a>
+</div>
 
 <h2>चिकित्सकीय संदर्भ और आगे पढ़ें</h2>
 
