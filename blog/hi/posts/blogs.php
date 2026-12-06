@@ -703,7 +703,7 @@ Acute isolated Meniscus Tear की clinical evaluation और treatment पर 
     ],
     'read_time' => '11 min read',
     'published_at' => '2026-12-06',
-    'status' => 'draft',
+    'status' => 'published',
 
     'faqs' => [
         [
