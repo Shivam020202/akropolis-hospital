@@ -1001,15 +1001,11 @@ Acute isolated Meniscus Tear की clinical evaluation और treatment पर 
 
 <p>सबसे सही तरीका है कि पहले दर्द का कारण समझा जाए, फिर मरीज की जरूरत और घुटने की स्थिति के अनुसार उपचार चुना जाए।</p>
 
-<h2>घुटने के दर्द के लिए Orthopedic परामर्श</h2>
+<h2>घुटने के दर्द के लिए Orthopedic Consultation</h2>
 
-<p>अगर घुटने का दर्द लगातार बना हुआ है, चलने-फिरने में परेशानी हो रही है या आप ऑपरेशन से पहले उपलब्ध गैर-सर्जिकल विकल्पों को समझना चाहते हैं, तो Orthopedic Specialist से जांच कराना उचित है।</p>
+<p>अगर घुटने का दर्द लगातार बना हुआ है, चलने-फिरने या सीढ़ियां चढ़ने में परेशानी हो रही है या उपचार के बावजूद राहत नहीं मिल रही है, तो सही कारण की जांच कराना और उपलब्ध उपचार विकल्प समझना जरूरी है।</p>
 
-<p><a href="/orthopedics">Akropolis Super Speciality Hospital के Orthopedics Department</a> में घुटने और अन्य हड्डियों तथा जोड़ों से जुड़ी समस्याओं का मूल्यांकन किया जाता है। जांच के बाद मरीज की स्थिति के अनुसार उपलब्ध उपचार विकल्पों पर चर्चा की जा सकती है।</p>
-
-<p><a href="/doctors/dr-prateek-girotra">Dr. Prateek Girotra</a> के बारे में अधिक जानकारी के लिए उनका डॉक्टर प्रोफाइल देखें।</p>
-
-<p>परामर्श या अपॉइंटमेंट के लिए <a href="/contact">Akropolis Hospital से संपर्क करें</a>।</p>
+<p>आप <a href="/orthopedics">Akropolis Super Speciality Hospital के Orthopedics Department</a> के बारे में जान सकते हैं या <a href="/doctors/dr-prateek-girotra">Dr. Prateek Girotra</a> की जानकारी देख सकते हैं। जरूरत होने पर <a href="/contact">परामर्श के लिए संपर्क करें</a>।</p>
 
 <h2>चिकित्सकीय संदर्भ और आगे पढ़ें</h2>
 
