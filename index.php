@@ -1,6 +1,28 @@
 <?php
-require_once 'includes/data.php';
-require_once 'includes/schema.php';
+require_once __DIR__ . '/includes/data.php';
+require_once __DIR__ . '/includes/schema.php';
+
+// Load shared blog helper
+require_once __DIR__ . '/blog/posts/blog-template.php';
+
+// Load latest published blogs separately by language
+$englishBlogs = load_blogs(__DIR__ . '/blog/en/posts/blogs.php');
+$hindiBlogs   = load_blogs(__DIR__ . '/blog/hi/posts/blogs.php');
+
+// Get the latest 2 posts from each language
+$homepageBlogs = [];
+
+foreach (array_slice($englishBlogs, 0, 2) as $blog) {
+    $blog['language'] = 'English';
+    $blog['language_code'] = 'en';
+    $homepageBlogs[] = $blog;
+}
+
+foreach (array_slice($hindiBlogs, 0, 2) as $blog) {
+    $blog['language'] = 'हिंदी';
+    $blog['language_code'] = 'hi';
+    $homepageBlogs[] = $blog;
+}
 $page_title = 'Akropolis Super Speciality Hospital | Best Hospital in Gurgaon';
 $page_description = 'Looking for the best super speciality hospital in Gurgaon? Akropolis offers advanced medical and diagnostic care, specialist services and 24/7 emergency care in Gurugram.';
 $canonical_url = '/';
@@ -990,62 +1012,162 @@ GOOD STAFF AND DOCTORS..',
   </section>
 
   <!-- Latest News / Blog Section -->
-  <section class="py-20 bg-gray-50 section-fade">
-    <div class="container mx-auto px-4">
-      <div class="flex flex-col md:flex-row justify-between items-end mb-12">
-        <div class="max-w-2xl">
-          <div class="inline-flex items-center space-x-2 bg-[#328CCB]/10 text-[#328CCB] px-4 py-2 rounded-full text-sm font-medium mb-6">
-            <?php echo getIcon('FileText', 'h-4 w-4'); ?>
-            <span>Health Insights</span>
-          </div>
-          <h3 class="text-4xl lg:text-5xl font-bold text-gray-900">Latest from <span class="text-[#328CCB]">Our Blog</span></h3>
+  
+<!-- Latest News / Blog Section -->
+<section class="py-20 bg-gray-50 section-fade">
+  <div class="container mx-auto px-4">
+
+    <!-- Section Heading -->
+    <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+      <div class="max-w-2xl">
+        <div class="inline-flex items-center space-x-2 bg-[#328CCB]/10 text-[#328CCB] px-4 py-2 rounded-full text-sm font-medium mb-6">
+          <?php echo getIcon('FileText', 'h-4 w-4'); ?>
+          <span>Health Insights</span>
         </div>
-        <a href="/blog/" class="text-[#328CCB] font-bold flex items-center space-x-2 hover:translate-x-2 transition-transform mt-6 md:mt-0">
-          <span>Read All Articles</span>
-          <?php echo getIcon('ArrowRight', 'h-5 w-5'); ?>
-        </a>
+
+        <h3 class="text-4xl lg:text-5xl font-bold text-gray-900">
+          Latest from <span class="text-[#328CCB]">Our Blog</span>
+        </h3>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        <?php foreach (array_slice($blogPosts, 0, 3) as $post): ?>
-          <div class="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden group hover:shadow-2xl transition-all duration-300">
-            <div class="relative h-56 overflow-hidden">
-              <img width="800" height="600" 
-                src="<?php echo $post['image']; ?>" 
-                alt="<?php echo $post['title']; ?>"
-                class="w-full h-full object-cover"
-              />
-              <div class="absolute top-4 left-4 bg-[#328CCB] text-white px-3 py-1 rounded-full text-xs font-bold">
-                <?php echo $post['category']; ?>
-              </div>
-            </div>
-            <div class="p-6">
-              <div class="flex items-center space-x-4 text-sm text-gray-500 mb-3">
-                <span class="flex items-center space-x-1">
-                  <?php echo getIcon('Calendar', 'h-4 w-4'); ?>
-                  <span><?php echo $post['date']; ?></span>
-                </span>
-                <span class="flex items-center space-x-1">
-                  <?php echo getIcon('Clock', 'h-4 w-4'); ?>
-                  <span><?php echo $post['readTime']; ?></span>
-                </span>
-              </div>
-              <h3 class="text-xl font-bold text-gray-900 mb-3 group-hover:text-[#328CCB] transition-colors">
-                <?php echo $post['title']; ?>
-              </h3>
-              <p class="text-gray-600 text-sm mb-6 line-clamp-2">
-                <?php echo $post['excerpt']; ?>
-              </p>
-              <a href="/blog/en/<?php echo $post['id']; ?>" class="inline-flex items-center space-x-2 text-[#D66C43] font-bold hover:text-[#c55a36] transition-colors">
-                <span>Read More</span>
-                <?php echo getIcon('ArrowRight', 'h-4 w-4'); ?>
-              </a>
-            </div>
-          </div>
-        <?php endforeach; ?>
-      </div>
+      <a href="/blog/"
+         class="text-[#328CCB] font-bold flex items-center space-x-2 hover:translate-x-2 transition-transform mt-6 md:mt-0">
+        <span>Read All Articles</span>
+        <?php echo getIcon('ArrowRight', 'h-5 w-5'); ?>
+      </a>
     </div>
-  </section>
+
+    <!-- Latest 2 English + 2 Hindi Blogs -->
+    <?php if (!empty($homepageBlogs)): ?>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <?php foreach ($homepageBlogs as $blog): ?>
+
+          <?php
+          $blogUrl = blog_post_url(
+              $blog['language_code'],
+              $blog['slug']
+          );
+
+          $blogTitle = (string)($blog['title'] ?? '');
+          $blogImage = (string)($blog['image'] ?? '');
+          $blogCategory = (string)($blog['category'] ?? '');
+          $blogExcerpt = (string)($blog['excerpt'] ?? '');
+          $blogAuthor = (string)($blog['author'] ?? '');
+          $blogReadTime = (string)($blog['read_time'] ?? '');
+          $blogDate = !empty($blog['published_at'])
+              ? date('M j, Y', strtotime($blog['published_at']))
+              : '';
+          ?>
+
+          <article class="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden group hover:shadow-2xl transition-all duration-300 flex flex-col">
+
+            <!-- Featured Image -->
+            <a href="<?php echo htmlspecialchars($blogUrl, ENT_QUOTES, 'UTF-8'); ?>"
+               class="block relative h-56 overflow-hidden">
+
+              <?php if ($blogImage !== ''): ?>
+                <img
+                  src="<?php echo htmlspecialchars($blogImage, ENT_QUOTES, 'UTF-8'); ?>"
+                  alt="<?php echo htmlspecialchars($blog['image_alt'] ?? $blogTitle, ENT_QUOTES, 'UTF-8'); ?>"
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+              <?php endif; ?>
+
+              <div class="absolute top-4 left-4 bg-[#328CCB] text-white px-3 py-1 rounded-full text-xs font-bold">
+                <?php echo htmlspecialchars($blogCategory, ENT_QUOTES, 'UTF-8'); ?>
+              </div>
+
+              <div class="absolute top-4 right-4 bg-white/95 text-gray-800 px-3 py-1 rounded-full text-xs font-semibold shadow-sm">
+                <?php echo htmlspecialchars($blog['language'], ENT_QUOTES, 'UTF-8'); ?>
+              </div>
+
+            </a>
+
+            <!-- Blog Details -->
+            <div class="p-6 flex flex-col flex-1">
+
+              <!-- Date and Reading Time -->
+              <div class="flex flex-wrap items-center gap-3 text-sm text-gray-500 mb-3">
+
+                <?php if ($blogDate !== ''): ?>
+                  <span class="flex items-center space-x-1">
+                    <?php echo getIcon('Calendar', 'h-4 w-4'); ?>
+                    <span><?php echo htmlspecialchars($blogDate, ENT_QUOTES, 'UTF-8'); ?></span>
+                  </span>
+                <?php endif; ?>
+
+                <?php if ($blogReadTime !== ''): ?>
+                  <span class="flex items-center space-x-1">
+                    <?php echo getIcon('Clock', 'h-4 w-4'); ?>
+                    <span><?php echo htmlspecialchars($blogReadTime, ENT_QUOTES, 'UTF-8'); ?></span>
+                  </span>
+                <?php endif; ?>
+
+              </div>
+
+              <!-- Title -->
+              <h3 class="text-xl font-bold text-gray-900 mb-3 leading-snug group-hover:text-[#328CCB] transition-colors">
+                <a href="<?php echo htmlspecialchars($blogUrl, ENT_QUOTES, 'UTF-8'); ?>">
+                  <?php echo htmlspecialchars($blogTitle, ENT_QUOTES, 'UTF-8'); ?>
+                </a>
+              </h3>
+
+              <!-- Excerpt -->
+              <p class="text-gray-600 text-sm mb-6 line-clamp-3 flex-1">
+                <?php echo htmlspecialchars($blogExcerpt, ENT_QUOTES, 'UTF-8'); ?>
+              </p>
+
+              <!-- Read More -->
+              <a href="<?php echo htmlspecialchars($blogUrl, ENT_QUOTES, 'UTF-8'); ?>"
+                 class="inline-flex items-center space-x-2 text-[#D66C43] font-bold hover:text-[#c55a36] transition-colors mt-auto">
+
+                <span><?php echo $blog['language_code'] === 'hi' ? 'पूरा पढ़ें' : 'Read More'; ?></span>
+
+                <?php echo getIcon('ArrowRight', 'h-4 w-4'); ?>
+
+              </a>
+
+            </div>
+
+          </article>
+
+        <?php endforeach; ?>
+
+      </div>
+
+    <?php else: ?>
+
+      <p class="text-center text-gray-500">
+        No blog posts available right now. Please check back soon.
+      </p>
+
+    <?php endif; ?>
+
+    <!-- Language Blog Links -->
+    <div class="flex flex-wrap justify-center gap-4 mt-12">
+
+      <a href="/blog/en/"
+         class="inline-flex items-center gap-2 bg-[#328CCB] hover:bg-[#2a7bb5] text-white px-6 py-3 rounded-lg font-semibold transition-colors">
+        English Blogs
+        <?php echo getIcon('ArrowRight', 'h-4 w-4'); ?>
+      </a>
+
+      <a href="/blog/hi/"
+         class="inline-flex items-center gap-2 bg-[#D66C43] hover:bg-[#c55a36] text-white px-6 py-3 rounded-lg font-semibold transition-colors">
+        हिंदी ब्लॉग
+        <?php echo getIcon('ArrowRight', 'h-4 w-4'); ?>
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
 </main>
 
 <!-- Footer -->
