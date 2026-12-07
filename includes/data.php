@@ -338,7 +338,23 @@ $doctors = [
         'department' => 'Pediatrics',
         'registrationVerified' => true,
         'description' => 'Dr. Madan Lal is a highly dedicated and experienced Pediatrician with over 12 years of expertise in child healthcare.'
-    ]
+    ],
+
+
+[
+    'id' => 'dr-shweta-gupta',
+    'name' => 'Dr. Shweta Gupta',
+    'specialization' => 'ENT Specialist & Otorhinolaryngologist',
+    'qualification' => 'MBBS, MS (ENT), Fellowship in Otology (Italy)',
+    'experience' => '10+ years',
+    'yearsAsSpecialist' => '10+ years of overall professional experience',
+    'opdTiming' => 'Mon-Sat: 8:00 AM - 8:00 PM',
+    'image' => '/assets/images/homepage/dr-shweta-gupta.webp',
+    'department' => 'ENT',
+    'registrationVerified' => true,
+    'description' => 'Dr. Shweta Gupta is an experienced ENT Specialist and Otorhinolaryngologist with over 10 years of overall medical experience. She has completed her MS in ENT from VMMC & Safdarjung Hospital, New Delhi, and a clinical fellowship in Otology, Neuro-Otology, Lateral Skull Base Surgery and Auditory Implants at Gruppo Otologico, Italy.'
+],
+
 ];
 
 // Insurance Partner Logos
