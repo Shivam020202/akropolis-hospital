@@ -8,7 +8,6 @@ declare(strict_types=1);
  * Implementation notes:
  * - Uses the shared Akropolis includes and the same page structure/design language
  *   as the Dr. Prateek Girotra profile.
- * - Doctor-specific facts below are taken from Dr. Shweta Gupta's supplied CV.
  * - Hospital affiliation and OPD timing reflect the hospital details confirmed
  *   separately by the site owner.
  */
@@ -41,7 +40,7 @@ $doctor_qualification = 'MBBS, MS (ENT), Fellowship in Otology (Italy)';
 $doctor_experience = '10+ years';
 $doctor_image = '/assets/images/homepage/dr-shweta-gupta.webp';
 $doctor_department = 'ENT';
-$doctor_description = 'Dr. Shweta Gupta is an ENT surgeon and Otorhinolaryngologist with professional experience dating from 2016. Her clinical training includes MS in ENT from Vardhman Mahavir Medical College and Safdarjung Hospital, New Delhi, and a clinical fellowship in Otology, Neuro-Otology, Lateral Skull Base Surgery and Auditory Implants at Gruppo Otologico, Italy.';
+$doctor_description = 'Dr. Shweta Gupta is an ENT surgeon and Otorhinolaryngologist with over 10 years of professional experience. Her clinical training includes MS in ENT from Vardhman Mahavir Medical College and Safdarjung Hospital, New Delhi, and a clinical fellowship in Otology, Neuro-Otology, Lateral Skull Base Surgery and Auditory Implants at Gruppo Otologico, Italy.';
 $opd_timing = 'Monday to Saturday, 8:00 AM to 8:00 PM';
 $hospital_name = 'Akropolis Super Speciality Hospital';
 $hospital_address = 'Near Vatika Chowk, Opposite Chinar Garden, Sector 69, Gurugram, Haryana 122101';
@@ -83,29 +82,29 @@ $page_description = 'Meet Dr. Shweta Gupta, ENT Specialist and Otorhinolaryngolo
 $canonical_url = '/doctors/dr-shweta-gupta';
 
 /* --------------------------------------------------------------------------
-   CV-derived content
+   Doctor profile content
    -------------------------------------------------------------------------- */
 
 $clinical_expertise = [
     [
         'icon' => 'Ear',
         'title' => 'Otology & Middle Ear Surgery',
-        'description' => 'Clinical experience in otology procedures, including tympanoplasty, mastoidectomy and stapedotomy. Her stated field of interest includes otology and endoscopic otological surgery.'
+        'description' => 'Her clinical work includes middle ear procedures such as tympanoplasty, mastoidectomy and stapedotomy. Otology and endoscopic otological surgery are also among her professional interests.'
     ],
     [
         'icon' => 'Activity',
-        'title' => 'Neuro-Otology & Auditory Implants',
-        'description' => 'Completed a clinical fellowship covering Otology, Neuro-Otology, Lateral Skull Base Surgery and Auditory Implants at Gruppo Otologico, Italy, in 2019.'
+        'title' => 'Advanced Otology Fellowship Training',
+        'description' => 'Completed specialist clinical fellowship training in Otology, Neuro-Otology, Lateral Skull Base Surgery and Auditory Implants at Gruppo Otologico, Italy, in 2019.'
     ],
     [
         'icon' => 'Wind',
         'title' => 'Endoscopic Sinus & Nasal Surgery',
-        'description' => 'Documented operative experience includes Functional Endoscopic Sinus Surgery (FESS) and septoplasty, alongside training in endoscopic sinus surgery.'
+        'description' => 'Her surgical experience includes Functional Endoscopic Sinus Surgery (FESS) and septoplasty. She has also completed hands-on training in endoscopic sinus surgery.'
     ],
     [
         'icon' => 'Microscope',
         'title' => 'Head & Neck Surgery',
-        'description' => 'Her documented surgical experience includes thyroidectomy and parotidectomy. She has also assisted in head and neck procedures such as laryngectomy, maxillectomy and neck dissection.'
+        'description' => 'Her surgical experience includes thyroidectomy and parotidectomy, as well as assisting with major head and neck procedures such as laryngectomy, maxillectomy and neck dissection.'
     ],
     [
         'icon' => 'Stethoscope',
@@ -114,8 +113,8 @@ $clinical_expertise = [
     ],
     [
         'icon' => 'Users',
-        'title' => 'Paediatric ENT Procedures',
-        'description' => 'Her documented operative experience includes adenoidectomy and adenotonsillectomy.'
+        'title' => 'Adenoid & Tonsil Surgery',
+        'description' => 'Her surgical experience includes adenoidectomy and adenotonsillectomy.'
     ],
 ];
 
@@ -142,10 +141,16 @@ $education = [
 
 $career = [
     [
-        'period' => 'March 2023 onward (CV record)',
+        'period' => 'Current',
+        'role' => 'ENT Specialist & Otorhinolaryngologist',
+        'institution' => 'Akropolis Super Speciality Hospital, Sector 69, Gurugram',
+        'detail' => 'Consultations for ENT and Otorhinolaryngology care.'
+    ],
+    [
+        'period' => 'Previous role · March 2023',
         'role' => 'Senior Consultant',
         'institution' => 'Aarvy Healthcare Superspeciality Hospital, Sector 90, Gurugram',
-        'detail' => 'The supplied CV records this role beginning in March 2023. Her current hospital affiliation for this profile is Akropolis Super Speciality Hospital, as confirmed by the hospital.'
+        'detail' => ''
     ],
     [
         'period' => 'June 2021 – February 2023',
@@ -189,12 +194,12 @@ $research = [
     [
         'title' => 'Cartilage Palisade Type I Tympanoplasty: Anatomical and Audiological Outcomes',
         'journal' => 'Otorhinolaryngology Clinics: An International Journal',
-        'detail' => 'The CV records this research article as published. The work also formed the subject of presentations at the 68th Annual Conference of the Association of Otolaryngologists of India (Gurgaon AOICON, January 2016) and for the Mukut Saharia Award at Maulana Azad Medical College, Delhi (February 2015).'
+        'detail' => 'She presented this research at the 68th Annual Conference of the Association of Otolaryngologists of India (Gurgaon AOICON) in January 2016 and for the Mukut Saharia Award at Maulana Azad Medical College, Delhi, in February 2015.'
     ],
     [
         'title' => 'Facial Nerve Branching Pattern as Seen in Parotidectomy in Indian Population – A Single Centre Experience',
         'journal' => 'European Journal of Pharmaceutical and Medical Research',
-        'detail' => 'Research article listed in the supplied CV.'
+        'detail' => 'Research examining facial nerve branching patterns in the context of parotidectomy.'
     ],
 ];
 
@@ -219,7 +224,7 @@ $conferences = [
 ];
 
 $academic_highlights = [
-    'Six years of teaching experience, with active involvement in teaching undergraduate and postgraduate students, as recorded in the CV.',
+    'Six years of teaching experience, including teaching undergraduate and postgraduate students.',
     'Participated as faculty at CME on Imaging in ENT at Maulana Azad Medical College & Lok Nayak Hospital, New Delhi, in August 2019.',
     'Participated as faculty at ENT Update at Maulana Azad Medical College & Lok Nayak Hospital, New Delhi, in December 2018.',
     'Contributed as a resource person at a World Hearing Day ear screening camp organised under the National Programme for Prevention and Control of Deafness in March 2019.',
@@ -242,7 +247,7 @@ $doctor_faqs = [
     ],
     [
         'question' => 'What are Dr. Shweta Gupta’s areas of clinical expertise?',
-        'answer' => 'Her documented clinical experience includes otology procedures, tympanoplasty, mastoidectomy, stapedotomy, Functional Endoscopic Sinus Surgery, septoplasty, thyroidectomy, parotidectomy, adenoidectomy, adenotonsillectomy and microlaryngeal surgery. Her CV also records experience assisting with major head and neck procedures and managing emergency airway procedures.'
+        'answer' => 'Her clinical and surgical experience includes tympanoplasty, mastoidectomy, stapedotomy, Functional Endoscopic Sinus Surgery, septoplasty, thyroidectomy, parotidectomy, adenoidectomy, adenotonsillectomy and microlaryngeal surgery. She has also assisted with major head and neck procedures and managed emergency ENT procedures.'
     ],
     [
         'question' => 'Does Dr. Shweta Gupta have specialised training in Otology?',
@@ -258,11 +263,11 @@ $doctor_faqs = [
     ],
     [
         'question' => 'Does Dr. Shweta Gupta have research publications?',
-        'answer' => 'Her CV lists research articles on anatomical and audiological outcomes of cartilage palisade Type I tympanoplasty and facial nerve branching patterns in parotidectomy in the Indian population.'
+        'answer' => 'Her research includes anatomical and audiological outcomes of cartilage palisade Type I tympanoplasty and facial nerve branching patterns in parotidectomy in the Indian population.'
     ],
     [
         'question' => 'Is Dr. Shweta Gupta registered with a medical council?',
-        'answer' => 'Her CV lists Delhi Medical Council registration number 08006.'
+        'answer' => 'Her medical registration is with the Delhi Medical Council (DMC), registration number 08006.'
     ],
 ];
 
@@ -395,9 +400,7 @@ include __DIR__ . '/../includes/head.php';
                     </p>
 
                     <p class="text-white/80 text-lg leading-relaxed max-w-3xl mb-7">
-                        Dr. Shweta Gupta is an ENT surgeon with experience dating from 2016.
-                        Her qualifications include <strong class="text-white">MBBS, MS in ENT and a clinical fellowship in Otology from Italy</strong>.
-                        Her documented clinical work spans otology, endoscopic sinus surgery, head and neck procedures and emergency ENT care.
+                        Dr. Shweta Gupta is an ENT surgeon and Otorhinolaryngologist with <strong class="text-white">10+ years of professional experience</strong>. Her qualifications include MBBS, MS in ENT and a clinical fellowship in Otology from Italy. Her clinical and surgical work spans otology, endoscopic sinus surgery, head and neck procedures and emergency ENT care.
                     </p>
 
                     <div class="flex flex-wrap gap-3 mb-8">
@@ -446,7 +449,7 @@ include __DIR__ . '/../includes/head.php';
                         <?php echo getIcon('GraduationCap', 'w-5 h-5'); ?>
                     </div>
                     <p class="text-2xl font-bold text-gray-900">6 years</p>
-                    <p class="text-sm text-gray-600">Teaching experience, as recorded in CV</p>
+                    <p class="text-sm text-gray-600">Teaching experience</p>
                 </div>
                 <div class="bg-white rounded-2xl shadow-lg border border-gray-100 p-5">
                     <div class="w-10 h-10 rounded-xl bg-blue-50 text-[#328CCB] flex items-center justify-center mb-3">
@@ -478,9 +481,7 @@ include __DIR__ . '/../includes/head.php';
                     <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">About Dr. Shweta Gupta</h2>
                     <div class="space-y-5 text-gray-700 leading-8 text-lg">
                         <p>
-                            Dr. Shweta Gupta is an ENT surgeon and Otorhinolaryngologist whose professional experience includes
-                            senior residency and consultant roles across hospitals in Delhi NCR. Her career timeline in the
-                            supplied CV begins in October 2016, followed by consultant appointments from 2020.
+                            Dr. Shweta Gupta is an ENT surgeon and Otorhinolaryngologist with more than a decade of professional experience across clinical and consultant roles in Delhi NCR. She currently consults at Akropolis Super Speciality Hospital, Gurugram.
                         </p>
                         <p>
                             She completed her <strong>MS in ENT at Vardhman Mahavir Medical College and Safdarjung Hospital,
@@ -489,16 +490,10 @@ include __DIR__ . '/../includes/head.php';
                             Lateral Skull Base Surgery and Auditory Implants under Dr. Prof. Mario Sanna.
                         </p>
                         <p>
-                            Her documented operative experience includes endoscopic surgeries, tympanoplasty, mastoidectomy,
-                            stapedotomy, Functional Endoscopic Sinus Surgery, septoplasty, thyroidectomy, parotidectomy,
-                            adenoidectomy, adenotonsillectomy and microlaryngeal surgeries. She has also assisted with
-                            head and neck procedures and managed emergency procedures including tracheostomy,
-                            esophagoscopy, bronchoscopy, neck exploration and repair.
+                            Her surgical experience includes endoscopic surgeries, tympanoplasty, mastoidectomy, stapedotomy, Functional Endoscopic Sinus Surgery, septoplasty, thyroidectomy, parotidectomy, adenoidectomy, adenotonsillectomy and microlaryngeal surgeries. She has also assisted with head and neck procedures and managed emergency procedures including tracheostomy, esophagoscopy, bronchoscopy, neck exploration and repair.
                         </p>
                         <p>
-                            Alongside clinical work, her CV records six years of teaching experience involving undergraduate
-                            and postgraduate students, research publications, conference presentations and faculty
-                            participation in academic programmes.
+                            Alongside clinical work, she brings six years of teaching experience involving undergraduate and postgraduate students, with research publications, conference presentations and faculty contributions to academic programmes.
                         </p>
                     </div>
                 </div>
@@ -534,7 +529,7 @@ include __DIR__ . '/../includes/head.php';
                             <span class="w-8 h-8 shrink-0 rounded-lg bg-blue-50 text-[#328CCB] flex items-center justify-center">
                                 <?php echo getIcon('ShieldCheck', 'w-4 h-4'); ?>
                             </span>
-                            <span class="text-gray-700">Delhi Medical Council registration listed in her CV</span>
+                            <span class="text-gray-700">Delhi Medical Council registration (DMC 08006)</span>
                         </li>
                     </ul>
                 </aside>
@@ -552,8 +547,7 @@ include __DIR__ . '/../includes/head.php';
                 </span>
                 <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Areas of ENT Expertise</h2>
                 <p class="text-gray-600 text-lg">
-                    Her CV documents operative and clinical experience across otology, rhinology,
-                    head and neck surgery, laryngeal procedures and emergency ENT care.
+                    Her clinical interests and surgical experience span otology, rhinology, head and neck surgery, laryngeal procedures and emergency ENT care.
                 </p>
             </div>
 
@@ -577,13 +571,11 @@ include __DIR__ . '/../includes/head.php';
             <div class="max-w-3xl mb-10">
                 <span class="inline-flex items-center gap-2 text-[#328CCB] bg-blue-50 rounded-full px-4 py-2 text-sm font-semibold mb-4">
                     <?php echo getIcon('Activity', 'w-4 h-4'); ?>
-                    Documented Clinical Work
+                    Clinical & Surgical Expertise
                 </span>
                 <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Clinical &amp; Surgical Experience</h2>
                 <p class="text-gray-600 text-lg leading-8">
-                    The following procedures and clinical responsibilities are listed in Dr. Shweta Gupta’s supplied CV.
-                    This section describes documented professional experience and is not a guarantee that every procedure
-                    is offered in every clinical situation.
+                    Dr. Shweta Gupta’s surgical experience covers a broad range of ENT procedures, head and neck surgery and emergency care. Treatment recommendations are based on each patient’s clinical assessment.
                 </p>
             </div>
 
@@ -604,7 +596,7 @@ include __DIR__ . '/../includes/head.php';
                 </article>
 
                 <article class="rounded-2xl border border-gray-100 bg-[#F7FAFC] p-7">
-                    <h3 class="text-xl font-bold text-gray-900 mb-4">Additional documented experience</h3>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Head & Neck and Emergency Procedures</h3>
                     <ul class="space-y-3 text-gray-700 leading-7 list-disc pl-5">
                         <li>Assisted and performed head and neck surgeries including laryngectomy, maxillectomy and neck dissection.</li>
                         <li>Emergency tracheostomies.</li>
@@ -658,8 +650,7 @@ include __DIR__ . '/../includes/head.php';
                 </span>
                 <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Professional Experience</h2>
                 <p class="text-gray-600 text-lg">
-                    The timeline below reproduces the roles and institutions recorded in the supplied CV.
-                    Her current affiliation for this profile is Akropolis Super Speciality Hospital.
+                    Dr. Shweta Gupta has worked in consultant and senior residency roles at leading hospitals in Delhi NCR. She currently consults at Akropolis Super Speciality Hospital, Gurugram.
                 </p>
             </div>
 
@@ -689,8 +680,7 @@ include __DIR__ . '/../includes/head.php';
                 </span>
                 <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Research &amp; Publications</h2>
                 <p class="text-gray-600 text-lg leading-8">
-                    Dr. Shweta Gupta’s CV lists research in tympanoplasty outcomes and facial nerve anatomy
-                    in parotidectomy, along with conference presentations based on her postgraduate research.
+                    Dr. Shweta Gupta’s research work explores tympanoplasty outcomes and facial nerve anatomy in parotidectomy. She has also presented her postgraduate research at professional conferences.
                 </p>
             </div>
 
@@ -707,7 +697,7 @@ include __DIR__ . '/../includes/head.php';
                     </article>
                 <?php endforeach; ?>
             </div>
-            <p class="text-sm text-gray-500 mt-5">Publication details are reproduced from the doctor’s supplied CV. External article links were not included because verified publication URLs or identifiers were not supplied.</p>
+            
         </div>
     </section>
 
@@ -722,8 +712,7 @@ include __DIR__ . '/../includes/head.php';
                     </span>
                     <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Professional Registration</h2>
                     <p class="text-gray-700 leading-7 mb-3"><strong>Delhi Medical Council</strong></p>
-                    <p class="text-gray-600 leading-7">Registration number: <strong>DMC 08006</strong>, as listed in the supplied CV.</p>
-                    <p class="text-sm text-gray-500 mt-4">The registration detail is transcribed from the CV and has not been independently checked against the council register on this page.</p>
+                    <p class="text-gray-600 leading-7">Delhi Medical Council registration number: <strong>DMC 08006</strong>.</p>
                 </article>
 
                 <article class="bg-[#F7FAFC] rounded-2xl border border-gray-100 p-8">
@@ -734,8 +723,7 @@ include __DIR__ . '/../includes/head.php';
                     <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Professional Membership</h2>
                     <h3 class="text-lg font-bold text-gray-900 mb-2">Association of Otolaryngologists of India (AOI)</h3>
                     <p class="text-gray-600 leading-7">
-                        The CV records membership of the Delhi Branch and Haryana Branch of the Association
-                        of Otolaryngologists of India.
+                        She is a member of the Delhi Branch and Haryana Branch of the Association of Otolaryngologists of India.
                     </p>
                 </article>
             </div>
@@ -752,8 +740,7 @@ include __DIR__ . '/../includes/head.php';
                 </span>
                 <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Conferences, Courses &amp; Workshops</h2>
                 <p class="text-gray-600 text-lg leading-8">
-                    Her CV records participation in ENT conferences, surgical workshops, cadaver dissection
-                    courses, academic updates and hearing-health initiatives between 2013 and 2022.
+                    Her professional development includes ENT conferences, surgical workshops, cadaver dissection courses, academic updates and hearing-health initiatives between 2013 and 2022.
                 </p>
             </div>
 
@@ -781,8 +768,7 @@ include __DIR__ . '/../includes/head.php';
                     </span>
                     <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Teaching &amp; Academic Contributions</h2>
                     <p class="text-gray-600 text-lg leading-8">
-                        The CV records six years of teaching experience and academic participation,
-                        including faculty roles, research presentations and community hearing-health work.
+                        She has six years of teaching experience and has contributed to academic programmes, research presentations and community hearing-health initiatives.
                     </p>
                 </div>
                 <div class="bg-[#F7FAFC] rounded-2xl border border-gray-100 p-7">
@@ -805,7 +791,7 @@ include __DIR__ . '/../includes/head.php';
             <div class="max-w-3xl mb-8">
                 <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-3">Additional Clinical Training</h2>
                 <p class="text-gray-600 leading-7">
-                    The CV also records early clinical roles undertaken during 2013 at VMMC &amp; Safdarjung Hospital.
+                    Her early clinical training also included roles in the Casualty Department and Sports Injury Centre Rehabilitation at VMMC &amp; Safdarjung Hospital in 2013.
                 </p>
             </div>
             <div class="grid md:grid-cols-2 gap-5">
@@ -828,8 +814,7 @@ include __DIR__ . '/../includes/head.php';
                 </span>
                 <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-5">Fields of Interest</h2>
                 <p class="text-gray-600 text-lg leading-8">
-                    Dr. Shweta Gupta’s CV identifies <strong>Otology, endoscopic surgeries in Otology and Rhinology,
-                    and Head &amp; Neck Surgery</strong> as her fields of interest.
+                    Dr. Shweta Gupta’s professional interests include <strong>Otology, endoscopic surgeries in Otology and Rhinology, and Head &amp; Neck Surgery</strong>.
                 </p>
             </div>
         </div>
