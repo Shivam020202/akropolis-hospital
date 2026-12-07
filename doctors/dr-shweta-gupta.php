@@ -141,13 +141,13 @@ $education = [
 
 $career = [
     [
-        'period' => 'Current',
+        'period' => 'December 2026 – Present',
         'role' => 'ENT Specialist & Otorhinolaryngologist',
         'institution' => 'Akropolis Super Speciality Hospital, Sector 69, Gurugram',
-        'detail' => 'Consultations for ENT and Otorhinolaryngology care.'
+        'detail' => 'Providing consultations for ENT and Otorhinolaryngology care.'
     ],
     [
-        'period' => 'Previous role · March 2023',
+        'period' => 'March 2023 – November 2026',
         'role' => 'Senior Consultant',
         'institution' => 'Aarvy Healthcare Superspeciality Hospital, Sector 90, Gurugram',
         'detail' => ''
