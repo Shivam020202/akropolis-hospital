@@ -1110,7 +1110,7 @@ Knee Osteoarthritis में व्यायाम, मांसपेशिय
     ],
 
     'content' => '<div class="my-6 rounded-xl border border-blue-200 bg-blue-50 p-6">
- <h2 class="!mt-0 !border-0 !pl-0 text-xl font-bold text-blue-900">Quick Answer: गर्दन में दर्द क्यों होता है?</h2>
+ <h2 class="!mt-0 !border-0 !pl-0 text-xl font-bold text-blue-900">गर्दन में दर्द क्यों होता है?</h2>
 
 <p class="!mb-0">गर्दन में दर्द आमतौर पर मांसपेशियों में खिंचाव, लंबे समय तक एक ही मुद्रा में बैठने, गलत तरीके से सोने, Cervical Spondylosis या गर्दन की नस पर दबाव के कारण होता है। यदि दर्द कंधे या हाथ तक फैलता है, सुन्नपन या कमजोरी होती है, या दर्द चोट और बुखार के साथ शुरू हुआ है, तो चिकित्सकीय जांच जरूरी हो सकती है।</p>
 </div>
@@ -1423,7 +1423,7 @@ Knee Osteoarthritis में व्यायाम, मांसपेशिय
     <a href="/contact" class="article-cta inline-block rounded-full bg-[#D66C43] px-8 py-3 font-bold no-underline transition-all hover:bg-[#c55a36]" style="color:#ffffff !important; text-decoration:none !important;">Book a Consultation</a>
 </div>
 
-<h2>Medical References and Further Reading</h2>
+<h2>चिकित्सकीय संदर्भ और आगे पढ़ें</h2>
 
 <p>गर्दन के दर्द के कारणों, चेतावनी वाले लक्षणों, जांच और उपचार से जुड़ी जानकारी के लिए निम्नलिखित चिकित्सा स्रोत देखे जा सकते हैं।</p>
 
@@ -1450,7 +1450,10 @@ Knee Osteoarthritis में व्यायाम, मांसपेशिय
     </li>
 </ul>
 
-<p><strong>Medical Disclaimer:</strong> यह लेख सामान्य स्वास्थ्य जानकारी के उद्देश्य से तैयार किया गया है। यह व्यक्तिगत चिकित्सकीय जांच, निदान या उपचार का विकल्प नहीं है। गर्दन में दर्द के साथ गंभीर लक्षण होने पर तुरंत चिकित्सा सहायता लें।</p>'
+<div class="my-8 rounded-2xl border border-gray-200 bg-gray-50 p-6 text-sm text-gray-700">
+    <strong>Medical Disclaimer:</strong> यह लेख सामान्य स्वास्थ्य जानकारी के उद्देश्य से तैयार किया गया है। यह व्यक्तिगत चिकित्सकीय जांच, निदान या उपचार का विकल्प नहीं है। गर्दन में दर्द के साथ गंभीर लक्षण होने पर तुरंत चिकित्सा सहायता लें।
+</div>'
+
 ],
 
 
