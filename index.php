@@ -635,7 +635,7 @@ include 'includes/head.php';
  */
 
 $google_rating = '4.7';
-$google_review_count = '1,655';
+$google_review_count = '1,678';
 
 $google_review_cta = 'https://g.page/r/Cb2miHWP9JTyEBE/review';
 
