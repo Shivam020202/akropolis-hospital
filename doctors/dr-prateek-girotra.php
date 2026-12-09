@@ -99,7 +99,7 @@ $registration_verified = !empty($doctor['registrationVerified']);
 |--------------------------------------------------------------------------
 */
 
-$page_title = 'Dr. Prateek Girotra, Orthopaedic Surgeon in Gurgaon | Akropolis';
+$page_title = 'Dr. Prateek Girotra, Best Orthopaedic Surgeon in Gurgaon | Akropolis';
 
 $page_description =
     'Meet Dr. Prateek Girotra, Orthopaedic Surgeon and Director & Head of Orthopedics at Akropolis Super Speciality Hospital in Gurugram. Explore his trauma, joint replacement and arthroscopy expertise, training, experience and publications.';
