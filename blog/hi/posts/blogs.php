@@ -656,7 +656,7 @@ Acute isolated Meniscus Tear की clinical evaluation और treatment पर 
     ],
 
      'content' => '<div class="my-6 rounded-xl border border-blue-200 bg-blue-50 p-6">
- <h2 class="!mt-0 !border-0 !pl-0 text-xl font-bold text-blue-900">Quick Answer: जोड़ों के दर्द का सबसे अच्छा इलाज क्या है?</h2>
+ <h2 class="!mt-0 !border-0 !pl-0 text-xl font-bold text-blue-900">जोड़ों के दर्द का सबसे अच्छा इलाज क्या है?</h2>
 
 <p class="!mb-0"> <strong>जोड़ों के दर्द का </strong> सबसे अच्छा इलाज उसके कारण पर निर्भर करता है। Osteoarthritis में व्यायाम, Physiotherapy और जरूरत के अनुसार वजन प्रबंधन मदद कर सकते हैं। Rheumatoid Arthritis में बीमारी को नियंत्रित करने वाली दवाओं की जरूरत हो सकती है, जबकि Gout, चोट और Joint Infection का उपचार अलग होता है। हर मरीज के लिए एक ही दवा या उपचार सही नहीं होता।</p>
 </div>
