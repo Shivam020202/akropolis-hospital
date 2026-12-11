@@ -1849,7 +1849,7 @@ Knee Osteoarthritis में व्यायाम, मांसपेशिय
     'excerpt' => 'सीने में दर्द या जलन गैस और हार्ट अटैक दोनों में हो सकती है। जानें हार्ट अटैक के शुरुआती लक्षण, दर्द हाथ या जबड़े तक फैलने के संकेत, गैस और हार्ट अटैक के बीच संभावित अंतर और इमरजेंसी में तुरंत क्या करना चाहिए।',
     'image' => '/assets/images/blog/Hindi/heart-attack-vs-gas-pain-in-hindi.webp',
     'image_alt' => 'हार्ट अटैक और गैस के दर्द में अंतर और उनके चेतावनी संकेत',
-    'author' => 'Dr. Prateek Girotra',
+    'author' => 'Akropolis Team',
     'category' => 'Cardiology',
     'tags' => [
         'हार्ट अटैक और गैस के दर्द में अंतर',
@@ -2150,6 +2150,20 @@ Knee Osteoarthritis में व्यायाम, मांसपेशिय
 <p>सीने में दर्द के कारण का मूल्यांकन करने के लिए समय पर चिकित्सकीय जांच जरूरी है। Akropolis Super Speciality Hospital के <a href="/cardiology">Cardiology Department</a> में हृदय संबंधी समस्याओं के मूल्यांकन और उपचार की सेवाओं की जानकारी उपलब्ध है। अस्पताल की वेबसाइट पर 2D Echo और अन्य Cardiac Diagnostic Services भी सूचीबद्ध हैं।</p>
 
 <p>यदि हार्ट अटैक का संदेह हो, तो नियमित अपॉइंटमेंट की प्रतीक्षा न करें। तुरंत Emergency Medical Help लें। Akropolis Hospital की वेबसाइट पर 24×7 Emergency Contact Number <strong>9100009744</strong> दिया गया है। अस्पताल की <a href="/emergency">Emergency Services</a> की जानकारी भी देख सकते हैं। राष्ट्रीय Emergency सहायता के लिए <strong>112</strong> पर कॉल करें।</p>
+
+
+<h2>हृदय संबंधी जांच के लिए डॉक्टर से कब परामर्श लें?</h2>
+
+<p>यदि आपको बार-बार सीने में असहजता, बिना स्पष्ट कारण सांस फूलने या हृदय स्वास्थ्य से जुड़ी कोई परेशानी हो रही है, तो इसके संभावित कारण का पता लगाने के लिए चिकित्सकीय जांच कराना उचित है।</p>
+
+<p>आप <a href="/cardiology">Akropolis Super Speciality Hospital के Cardiology Department</a> के बारे में अधिक जान सकते हैं या व्यक्तिगत परामर्श के लिए अस्पताल से संपर्क कर सकते हैं।</p>
+
+<div class="my-10 rounded-2xl bg-gradient-to-r from-[#328CCB] to-[#2a7bb5] p-8 text-center text-white shadow-xl">
+    <h3 class="!mt-0 !mb-3 !border-0 !pl-0 !text-white">क्या आपको हृदय संबंधी जांच की जरूरत है?</h3>
+    <p class="!mb-6 !text-white">यदि सीने में बार-बार असहजता या हृदय स्वास्थ्य से जुड़ी कोई परेशानी हो रही है, तो उचित जांच और चिकित्सकीय सलाह के लिए परामर्श लें।</p>
+    <a href="/contact" class="article-cta inline-block rounded-full bg-[#D66C43] px-8 py-3 font-bold no-underline transition-all hover:bg-[#c55a36]" style="color:#ffffff !important; text-decoration:none !important;">परामर्श के लिए संपर्क करें</a>
+</div>
+
 
 <h2>निष्कर्ष</h2>
 
