@@ -597,11 +597,11 @@ Acute isolated Meniscus Tear की clinical evaluation और treatment पर 
 ],
 
 [
-    'slug' => 'jodo-ke-dar-ka-sabse-acha-ilaj',
+    'slug' => 'jodo-ke-dard-ka-sabse-acha-ilaj',
     'title' => 'जोड़ों के दर्द का सबसे अच्छा इलाज क्या है? कारण और उपचार के विकल्प',
     'excerpt' => 'जोड़ों में दर्द Osteoarthritis, Rheumatoid Arthritis, Gout, चोट या संक्रमण के कारण हो सकता है। जानें जोड़ों के दर्द का सबसे अच्छा इलाज कैसे तय होता है, कौन से उपचार उपलब्ध हैं, किस डॉक्टर से मिलें और किन लक्षणों में तुरंत जांच जरूरी है।',
-    'image' => '/assets/images/blog/Hindi/jodo-ke-dar-ka-ilaj.webp',
-    'image_alt' => 'जोड़ों के दर्द के कारण और उपचार के विकल्प दर्शाता मेडिकल चित्र',
+    'image' => '/assets/images/blog/Hindi/jodo-ke-dard-ka-ilaj.webp',
+    'image_alt' => 'जोड़ों के दर्द के कारण और उपचार के विकल्प',
     'author' => 'Dr. Prateek Girotra',
     'category' => 'Orthopedics',
     'tags' => [
@@ -618,7 +618,7 @@ Acute isolated Meniscus Tear की clinical evaluation और treatment पर 
     ],
     'read_time' => '12 min',
     'published_at' => '2026-12-11',
-    'status' => 'draft',
+    'status' => 'published',
 
     'faqs' => [
         [
