@@ -1040,7 +1040,7 @@ Acute isolated Meniscus Tear की clinical evaluation और treatment पर 
     <a href="/contact" class="article-cta inline-block rounded-full bg-[#D66C43] px-8 py-3 font-bold no-underline transition-all hover:bg-[#c55a36]" style="color:#ffffff !important; text-decoration:none !important;">Book a Consultation</a>
 </div>
 
-<h2>Medical References and Further Reading</h2>
+<h2>चिकित्सकीय संदर्भ और आगे पढ़ें</h2>
 
 <p>जोड़ों के दर्द के कारणों, गठिया के प्रकार, चेतावनी वाले लक्षणों और उपचार विकल्पों के बारे में अधिक जानकारी के लिए निम्नलिखित चिकित्सा स्रोत देखे जा सकते हैं।</p>
 
@@ -2171,7 +2171,7 @@ Knee Osteoarthritis में व्यायाम, मांसपेशिय
 
 <p>फिर भी हार्ट अटैक में अपच या जलन जैसा एहसास भी हो सकता है। इसलिए दर्द की जगह, भोजन से संबंध या Antacid से मिली राहत के आधार पर खुद से निर्णय न लें। नए या असामान्य सीने के दर्द को गंभीरता से लें और हार्ट अटैक का संदेह होने पर तुरंत Emergency Medical Help लें।</p>
 
-<h2>Medical References and Further Reading</h2>
+<h2>चिकित्सकीय संदर्भ और आगे पढ़ें</h2>
 
 <p>हार्ट अटैक के लक्षण, गैस और Heartburn से जुड़े सीने के दर्द तथा Emergency Response के बारे में अधिक जानकारी के लिए निम्नलिखित चिकित्सा स्रोत देखे जा सकते हैं।</p>
 
@@ -2588,7 +2588,7 @@ Knee Osteoarthritis में व्यायाम, मांसपेशिय
 
 <p>सबसे अच्छा तरीका है कि छोटे बदलावों से शुरुआत करें और उन्हें अपनी दिनचर्या का हिस्सा बनाएं। हृदय स्वास्थ्य की देखभाल किसी एक दिन का काम नहीं, बल्कि लंबे समय तक अपनाई जाने वाली आदतों का परिणाम है।</p>
 
-<h2>Medical References and Further Reading</h2>
+<h2>चिकित्सकीय संदर्भ और आगे पढ़ें</h2>
 
 <p>हृदय रोग की रोकथाम, स्वस्थ भोजन, शारीरिक गतिविधि और जोखिम कारकों की निगरानी के बारे में अधिक जानकारी के लिए निम्नलिखित विश्वसनीय चिकित्सा स्रोत देखें।</p>
 
