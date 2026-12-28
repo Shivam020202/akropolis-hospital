@@ -8,6 +8,8 @@ RewriteEngine On
 
 RewriteRule ^migraine-treatment/haryana/(ambala|bhiwani|charkhi-dadri|faridabad|fatehabad|gurgaon|jhajjar|jind|kaithal|karnal|kurukshetra|mahendragarh|mewat|palwal|panchkula|panipat|rewari|rohtak|sirsa|sonipat|yamunanagar)(/.*)?$ - [G,L,NC]
 
+RewriteRule ^neurologist/haryana/(palwal|ambala|charkhi-dadri|mewat)(/.*)?$ - [G,L,NC]
+
 # Serve AVIF images with the correct MIME type
 AddType image/avif .avif
 
