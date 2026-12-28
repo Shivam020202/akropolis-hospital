@@ -21,6 +21,8 @@ RewriteRule ^heart-care/haryana/(ambala|bhiwani|charkhi-dadri|fatehabad|hisar|jh
 
 RewriteRule ^neurology/haryana/(fatehabad|panchkula|mewat|sonipat|sirsa)(/.*)?$ - [G,L,NC]
 
+RewriteRule ^obstetrics-gynecology/haryana/(faridabad|jind|karnal|mewat|panipat|panchkula|sonipat)(/.*)?$ - [G,L,NC]
+
 # Serve AVIF images with the correct MIME type
 AddType image/avif .avif
 
