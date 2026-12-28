@@ -19,6 +19,8 @@ RewriteRule ^heart-blockage-treatment/haryana/(ambala|bhiwani|charkhi-dadri|fate
 
 RewriteRule ^heart-care/haryana/(ambala|bhiwani|charkhi-dadri|fatehabad|hisar|jhajjar|jind|kaithal|kurukshetra|mahendragarh|mewat|panipat|rohtak|sirsa|sonipat)(/.*)?$ - [G,L,NC]
 
+RewriteRule ^neurology/haryana/(fatehabad|panchkula|mewat|sonipat|sirsa)(/.*)?$ - [G,L,NC]
+
 # Serve AVIF images with the correct MIME type
 AddType image/avif .avif
 
