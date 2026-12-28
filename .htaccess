@@ -13,6 +13,8 @@ RewriteRule ^cardiologist/haryana/(charkhi-dadri|fatehabad|hisar|jhajjar|karnal|
 
 RewriteRule ^brain-tumor-treatment/haryana/(ambala|bhiwani|charkhi-dadri|faridabad|fatehabad|hisar|jhajjar|jind|kaithal|karnal|kurukshetra|mahendragarh|mewat|palwal|panchkula|panipat|rewari|rohtak|sirsa|sonipat|yamunanagar)(/.*)?$ - [G,L,NC]
 
+RewriteRule ^dil-ka-doctor/haryana/(ambala|bhiwani|charkhi-dadri|fatehabad|jhajjar|kaithal|karnal|kurukshetra|mahendragarh|mewat|palwal|panchkula|panipat|sirsa|sonipat|yamunanagar)(/.*)?$ - [G,L,NC]
+
 # Serve AVIF images with the correct MIME type
 AddType image/avif .avif
 
