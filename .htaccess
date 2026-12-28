@@ -1,4 +1,13 @@
 RewriteEngine On
+
+# ==================================================
+# REMOVED MIGRAINE TREATMENT LOCATION PAGES
+# HTTP 410 Gone
+# Keep Hisar accessible
+# ==================================================
+
+RewriteRule ^migraine-treatment/haryana/(ambala|bhiwani|charkhi-dadri|faridabad|fatehabad|gurgaon|jhajjar|jind|kaithal|karnal|kurukshetra|mahendragarh|mewat|palwal|panchkula|panipat|rewari|rohtak|sirsa|sonipat|yamunanagar)(/.*)?$ - [G,L,NC]
+
 # Serve AVIF images with the correct MIME type
 AddType image/avif .avif
 
@@ -69,3 +78,4 @@ RewriteRule ^index\.php$ / [R=301,L]
 # ─── Redirect blog post trailing slashes to non-trailing slashes ─────────────
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^blog/(hi|en)/([a-z0-9\-]+)/$ /blog/$1/$2 [R=301,L]
+
