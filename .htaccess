@@ -7,7 +7,7 @@ RewriteEngine On
 
 RewriteRule ^migraine-treatment/haryana/(ambala|bhiwani|charkhi-dadri|faridabad|fatehabad|gurgaon|jhajjar|jind|kaithal|karnal|kurukshetra|mahendragarh|mewat|palwal|panchkula|panipat|rewari|rohtak|sirsa|sonipat|yamunanagar)(/.*)?$ - [G,L,NC]
 
-RewriteRule ^neurologist/haryana/(palwal|ambala|charkhi-dadri|mewat)(/.*)?$ - [G,L,NC]
+RewriteRule ^neurologist/haryana/(ambala|bhiwani|charkhi-dadri|fatehabad|karnal|kurukshetra|mahendragarh|mewat|palwal|sonipat)(/.*)?$ - [G,L,NC]
 
 RewriteRule ^cardiologist/haryana/(charkhi-dadri|fatehabad|hisar|jhajjar|karnal|mahendragarh|mewat|panipat|rohtak|sirsa|sonipat)(/.*)?$ - [G,L,NC]
 
