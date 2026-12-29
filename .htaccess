@@ -27,6 +27,8 @@ RewriteRule ^orthopedic-hospital/haryana/(ambala|bhiwani|charkhi-dadri|fatehabad
 
 RewriteRule ^stroke-treatment/haryana/(ambala|bhiwani|charkhi-dadri|faridabad|fatehabad|hisar|jhajjar|jind|kaithal|karnal|kurukshetra|mahendragarh|mewat|palwal|panchkula|panipat|rewari|rohtak|sirsa|sonipat|yamunanagar)(/.*)?$ - [G,L,NC]
 
+RewriteRule ^plastic-surgery/haryana/(ambala|bhiwani|charkhi-dadri|faridabad|fatehabad|jhajjar|jind|kaithal|karnal|kurukshetra|mahendragarh|mewat|palwal|panchkula|panipat|rewari|rohtak|sirsa|sonipat|yamunanagar)(/.*)?$ - [G,L,NC]
+
 # Serve AVIF images with the correct MIME type
 AddType image/avif .avif
 
