@@ -101,4 +101,3 @@ RewriteRule ^index\.php$ / [R=301,L]
 # ─── Redirect blog post trailing slashes to non-trailing slashes ─────────────
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^blog/(hi|en)/([a-z0-9\-]+)/$ /blog/$1/$2 [R=301,L]
-
