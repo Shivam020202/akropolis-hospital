@@ -29,6 +29,8 @@ RewriteRule ^stroke-treatment/haryana/(ambala|bhiwani|charkhi-dadri|faridabad|fa
 
 RewriteRule ^plastic-surgery/haryana/(ambala|bhiwani|charkhi-dadri|faridabad|fatehabad|jhajjar|jind|kaithal|karnal|kurukshetra|mahendragarh|mewat|palwal|panchkula|panipat|rewari|rohtak|sirsa|sonipat|yamunanagar)(/.*)?$ - [G,L,NC]
 
+RewriteRule ^haddi-ka-doctor/delhi/(central-delhi|chittaranjan-park|defence-colony|east-delhi|greater-kailash|janakpuri|karol-bagh|lajpat-nagar|laxmi-nagar|nehru-place|north-delhi|north-east-delhi|north-west-delhi|paschim-vihar|pitampura|punjabi-bagh|saket|shahdara|south-delhi|south-west-delhi|vikaspuri)(/.*)?$ - [G,L,NC]
+
 # Serve AVIF images with the correct MIME type
 AddType image/avif .avif
 
